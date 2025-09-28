@@ -1,0 +1,13 @@
+# Python Virtual Environments
+venv/
+.venv/
+env/
+*.pyc
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Data files (we only need the scripts to generate them)
+*.csv
+*.pkl
